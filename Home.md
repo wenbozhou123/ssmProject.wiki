@@ -123,8 +123,8 @@ kubectl create -f propel-ingress-sp-ui.yaml
 kubectl create -f propel-sx-client-ui.yaml
 ```
 #### 17.Do Re-index
- a.Locate to catalog pod
- b.Run the following steps
+　a.　Locate to catalog pod  
+　b.　Run the following steps
 ```
 source /bin/secret.sh
 declare_secret "RABBIT_PASS" "ITOM_ITSMA_DB_PASSWORD"
