@@ -11,3 +11,8 @@ c. Backup the supplier information
 ```
 tar -cvf propel_db.tar propel/*
 ```
+#### 4.Stop all Service Portal pods in 2017.07 release
+#### 5.Backup db/propel in 2017.07 release -->(path:/var/vols/itom/itsma/itsma-itsma-db)
+```
+mv propel propel.bak
+```
