@@ -4,9 +4,9 @@
 　a. Login to propel/launchpad  
 　b. Click Supplier  
 　c. Backup the supplier information    
-　　+ Endpoint  
-　　+ Login name/password (SM intgAdmin and its password -- ask suite what's the new password)  
-　　+ LWSSO domain/init string (this is the same when you installing the 2017.07 release)  
+　　i. Endpoint  
+　　ii. Login name/password (SM intgAdmin and its password -- ask suite what's the new password)  
+　　iii. LWSSO domain/init string (this is the same when you installing the 2017.07 release)  
 #### 3.Backup SP database files db/propel in 2017.04 -->(path:/var/vols/itom/itsma/itsma-itsma)
 ```
 tar -cvf propel_db.tar propel/*
