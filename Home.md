@@ -18,6 +18,11 @@ mv propel propel.bak
 ```
 #### 6.Copy database backup file propel_db.tar to db folder in 2017.07 release
 #### 7.Unzip propel_db.tar in db folder
-`
+```
 tar -xvf propel_db.tar
-`
+```
+#### 8.change owner and permission of propel folder
+```
+chown -R itsma:itsma propel
+chmod 700 propel
+```
