@@ -26,3 +26,15 @@ tar -xvf propel_db.tar
 chown -R itsma:itsma propel
 chmod 700 propel
 ```
+#### 9.Remove file propel/postgresql.initialized
+#### 10.Start propel-postgres-configmap.yaml and propel-postgres.yaml
+```
+kubectl create -f propel-postgres-configmap.yaml
+kubectl create -f propel-postgres.yaml
+```
+#### Locate to propel postgresql pod to setup the database for 2017.07 release
+##### 1.Locate to the postgresql pod
+```
+kubectl exec -it {pod-name} -n {namepaces} -c {container-name} bash
+eg:kubectl exec -it propel-postgresql-2659826223-1nnfk -n itsma1 -c postgresql bash
+```
