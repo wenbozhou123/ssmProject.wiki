@@ -92,8 +92,8 @@ kubectl create -f propel-sx-ui.yaml
 ```
 #### 13.Login propel/launchpad to Re-customize your modification on content packs
 #### 14.Login propel/launchpad to modify supplier information is necessary
-a.Login propel/launchpad
-b.Click Supplier
+a.Login propel/launchpad  
+b.Click Supplier  
 c.Modify the supplier's Endpoint , integration user/password, lwsso related information if necessary
 #### 15.Restart propel-sx pod
 #### 16.Start other services
