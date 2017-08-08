@@ -36,5 +36,30 @@ kubectl create -f propel-postgres.yaml
 ##### 1.Locate to the postgresql pod
 ```
 kubectl exec -it {pod-name} -n {namepaces} -c {container-name} bash
+
 eg:kubectl exec -it propel-postgresql-2659826223-1nnfk -n itsma1 -c postgresql bash
+```
+##### 2.Initialize database to get the new database role created
+```
+cd docker-entrypoint-initdb.d
+source init.sh (NOTE: ignore the errors)
+```
+##### 3.Update database owners to new role
+```
+su postgres
+psql
+alter database analytics owner to serviceportalbackend;
+alter database bpmdb owner to serviceportalbackend;
+alter database dashboarddb owner to serviceportalbackend;
+alter database jumpstart owner to serviceportalbackend;
+alter database notificationdb owner to serviceportalbackend;
+alter database sxdb owner to serviceportalbackend;
+alter database catalog owner to serviceportalbackend;
+grant analytics to serviceportalbackend;
+grant bpmuser to serviceportalbackend;
+grant catalog to serviceportalbackend;
+grant dashboard to serviceportalbackend;
+grant notification to serviceportalbackend;
+grant jumpstart to serviceportalbackend;
+grant sxuser to serviceportalbackend;
 ```
