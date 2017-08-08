@@ -33,18 +33,18 @@ kubectl create -f propel-postgres-configmap.yaml
 kubectl create -f propel-postgres.yaml
 ```
 #### 11.Locate to propel postgresql pod to setup the database for 2017.07 release
- a. Locate to the postgresql pod
+　a. Locate to the postgresql pod
 ```
 kubectl exec -it {pod-name} -n {namepaces} -c {container-name} bash
 
 eg:kubectl exec -it propel-postgresql-2659826223-1nnfk -n itsma1 -c postgresql bash
 ```
- b. Initialize database to get the new database role created
+　b. Initialize database to get the new database role created
 ```
 cd docker-entrypoint-initdb.d
 source init.sh (NOTE: ignore the errors)
 ```
- c. Update database owners to new role
+　c. Update database owners to new role
 ```
 su postgres
 psql
@@ -63,19 +63,19 @@ grant notification to serviceportalbackend;
 grant jumpstart to serviceportalbackend;
 grant sxuser to serviceportalbackend;
 ```
- d. Exit postgresql pod to master node
+　d. Exit postgresql pod to master node
 ```
 \q
 exit
 exit
 ```
 #### 12.Startup Service Portal for setting up supplier with new SM (NOTE: DONOT startup propel-propeltool.yaml) -- in itom-service-portal-2.20.4-release.003/yamls folder
- a. Restart propel-postgres pod
+　a. Restart propel-postgres pod
 ```
 kubectl delete -f propel-postgres.yaml
 kubectl create -f propel-postgres.yaml
 ```
- b. Startup some service pods
+　b. Startup some service pods
 ```
 kubectl create -f propel-configmap.yaml
 kubectl create -f propel-ingress-api.yaml
