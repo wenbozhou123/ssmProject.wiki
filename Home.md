@@ -141,3 +141,6 @@ export SEARCH_TRANSPORT_USER_PASSWORD="SEARCH_TRANSPORT_USER_PASSWORD"
 export CID=`hostname -f`
 java -jar catalog.jar reindex config.yml (path:/opt/hp/propel/catalog)
 ```
+----------
+#### tips
+
