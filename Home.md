@@ -63,3 +63,30 @@ grant notification to serviceportalbackend;
 grant jumpstart to serviceportalbackend;
 grant sxuser to serviceportalbackend;
 ```
+##### 4.Exit postgresql pod to master node
+```
+\q
+exit
+exit
+```
+#### Startup Service Portal for setting up supplier with new SM (NOTE: DONOT startup propel-propeltool.yaml) -- in itom-service-portal-2.20.4-release.003/yamls folder
+##### 1.Restart propel-postgres pod
+```
+kubectl delete -f propel-postgres.yaml
+kubectl create -f propel-postgres.yaml
+```
+##### 2.Startup some service pod
+```
+kubectl create -f propel-configmap.yaml
+kubectl create -f propel-ingress-api.yaml
+kubectl create -f propel-ingress-sp.yaml
+kubectl create -f propel-rabbitmq.yaml
+kubectl create -f propel-portal.yaml
+kubectl create -f propel-launchpad.yaml
+kubectl create -f propel-catalog.yaml
+kubectl create -f propel-catalog-ui.yaml
+kubectl create -f propel-diagnostics.yaml
+kubectl create -f propel-diagnostics-ui.yaml
+kubectl create -f propel-sx.yaml
+kubectl create -f propel-sx-ui.yaml
+```
