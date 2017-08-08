@@ -97,7 +97,7 @@ kubectl create -f propel-sx-ui.yaml
 　c. Modify the supplier's Endpoint , integration user/password, lwsso related information if necessary
 #### 15.Restart propel-sx pod
 #### 16.Start other services
- a. Run the following steps in itom-service-portal-2.20.4-release.003/yamls folder
+　a. Run the following steps in itom-service-portal-2.20.4-release.003/yamls folder
 ```
 kubectl create -f propel-autopass-config.yaml
 kubectl create -f propel-autopass-import-license.yaml
@@ -117,7 +117,7 @@ kubectl create -f propel-subscription-ui.yaml
 kubectl create -f propel-analytics.yaml
 kubectl create -f propel-propeltool.yaml
 ```
- b. Run the following steps in itom-service-portal-ui-2.20.4-release.003/yamls folder
+　b. Run the following steps in itom-service-portal-ui-2.20.4-release.003/yamls folder
 ```
 kubectl create -f propel-ingress-sp-ui.yaml
 kubectl create -f propel-sx-client-ui.yaml
