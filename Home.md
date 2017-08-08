@@ -145,7 +145,7 @@ java -jar catalog.jar reindex config.yml (path:/opt/hp/propel/catalog)
 #### tips
 if you can not get SM password and  LWSSO init string,then you can Locate to the propel-propeltool pod to getting them. 
  
-run the fillowing steps
+run the following steps
 ```
 kubectl exec -it {propel-propeltool-pod-name} -n {namespace} -c {propel-propeltool-container-name} bash
 get_secret "sm_integration_password_secret_key"
